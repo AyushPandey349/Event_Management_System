@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "tech-conference",
+      "description": "A bustling tech conference with many attendees.",
+      "imageUrl": "https://images.unsplash.com/photo-1700936655679-83f4b37d7d74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWNoJTIwY29uZmVyZW5jZXxlbnwwfHx8fDE3NjY4NTYzMTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech conference"
+    },
+    {
+      "id": "music-festival",
+      "description": "An outdoor music festival at sunset.",
+      "imageUrl": "https://images.unsplash.com/photo-1619229725920-ac8b63b0631a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtdXNpYyUyMGZlc3RpdmFsfGVufDB8fHx8MTc2Njg5NzU1NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "music festival"
+    },
+    {
+      "id": "art-exhibition",
+      "description": "An art gallery with paintings on the wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1606819717115-9159c900370b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc2Njg2MDk3M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art gallery"
+    },
+    {
+      "id": "food-workshop",
+      "description": "A hands-on cooking workshop.",
+      "imageUrl": "https://images.unsplash.com/photo-1571211905393-6de67ff8fb61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjb29raW5nJTIwd29ya3Nob3B8ZW58MHx8fHwxNzY2OTI5MDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking workshop"
+    },
+    {
+      "id": "yoga-retreat",
+      "description": "People doing yoga outdoors in a serene location.",
+      "imageUrl": "https://images.unsplash.com/photo-1687875495230-96dfea96d9da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx5b2dhJTIwcmV0cmVhdHxlbnwwfHx8fDE3NjY5MjkwMjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga retreat"
+    },
+    {
+      "id": "book-fair",
+      "description": "A large book fair with many stalls.",
+      "imageUrl": "https://images.unsplash.com/photo-1533669955142-6a73332af4db?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxib29rJTIwZmFpcnxlbnwwfHx8fDE3NjY5MTIwNDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "book fair"
+    },
+    {
+      "id": "charity-run",
+      "description": "A marathon or charity run in a city.",
+      "imageUrl": "https://picsum.photos/seed/7/600/400",
+      "imageHint": "marathon run"
+    },
+    {
+      "id": "comedy-night",
+      "description": "A stand-up comedian on a stage.",
+      "imageUrl": "https://images.unsplash.com/photo-1618861297248-3438b3d9aae9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb21lZHklMjBzdGFnZXxlbnwwfHx8fDE3NjY4NDU0MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "comedy stage"
+    }
+  ]
+}

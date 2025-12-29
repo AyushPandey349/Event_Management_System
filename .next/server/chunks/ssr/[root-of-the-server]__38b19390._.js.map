@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 17, "column": 0}, "map": {"version":3,"sources":["file:///workspaces/Event_Management_System/src/app/page.tsx"],"sourcesContent":["export default async function Home({\n  searchParams,\n}: {\n  searchParams: Promise<{\n    query?: string;\n    category?: string;\n  }>;\n}) {\n  const params = await searchParams;\n  const query = params?.query ?? \"\";\n  const category = params?.category ?? \"\";\n\n  const filteredEvents = events.filter(event => {\n    const matchesQuery =\n      event.name.toLowerCase().includes(query.toLowerCase()) ||\n      event.description.toLowerCase().includes(query.toLowerCase());\n\n    const matchesCategory = category\n      ? event.category.toLowerCase() === category.toLowerCase()\n      : true;\n\n    return matchesQuery && matchesCategory;\n  });\n"],"names":[],"mappings":";;;;AAAe,eAAe,KAAK,EACjC,YAAY,EAMb;IACC,MAAM,SAAS,MAAM;IACrB,MAAM,QAAQ,QAAQ,SAAS;IAC/B,MAAM,WAAW,QAAQ,YAAY;IAErC,MAAM,iBAAiB,OAAO,MAAM,CAAC,CAAA;QACnC,MAAM,eACJ,MAAM,IAAI,CAAC,WAAW,GAAG,QAAQ,CAAC,MAAM,WAAW,OACnD,MAAM,WAAW,CAAC,WAAW,GAAG,QAAQ,CAAC,MAAM,WAAW;QAE5D,MAAM,kBAAkB,WACpB,MAAM,QAAQ,CAAC,WAAW,OAAO,SAAS,WAAW,KACrD;QAEJ,OAAO,gBAAgB;IACzB;AAAE","debugId":null}}]
+}
